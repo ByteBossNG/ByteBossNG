@@ -4,7 +4,7 @@
 I'm a tech enthusiast with a strong interest in well-designed, user-friendly applications. I'm at the beginning of my coding journey and am eager to explore the possibilities within the field.
 
 ### Learning Goals
-Currently, I am focused on building foundational coding skills. By 2025, I hope to look back and see significant progress.
+Currently, I am focused on building foundational coding skills. By 2028, I hope to look back and see significant progress.
 
 ### Volunteer Work
 I also volunteer as a translator for Hausa and Nigerian Pidgin Language, helping make information more accessible in my community.
